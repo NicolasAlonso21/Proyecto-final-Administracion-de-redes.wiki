@@ -132,7 +132,7 @@ Imagen 7:Tabla funcionamiento Firewall.
 
 Por ultimo podemos ver la configuración realizada e implemantada en este proyecto el la siguiente imagen:
 
-(ANEXAR IMAGEN)
+![Imagen de WhatsApp 2023-05-18 a las 11 31 21](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/dc42a54a-c5f8-4254-a7da-762ef762f7aa)
 
 Imagen 8: Configuraciones implemnetadas en el Firewall.
 
@@ -140,6 +140,8 @@ Imagen 8: Configuraciones implemnetadas en el Firewall.
 
 # **_RESULTADOS Y VERIFICACIÓN_**
 
+
+Imagen 9: Imagen validacion el flujo de red en la toplogia.
 # **_CONCLUSIONES_**
 
 Dado que la red empresarial implementada en Mininet, el comportamiento de la red se puede simular e imitar con precisión y realismo. Esto proporciona un entorno controlado para probar y verificar el comportamiento de la red y detectar posibles problemas. Iperf y pingall se utilizan para medir el rendimiento al verificar la conectividad de una red empresarial. Estos comandos demostraron ser herramientas útiles y validaron la adopción del paradigma SDN para redes empresariales.
