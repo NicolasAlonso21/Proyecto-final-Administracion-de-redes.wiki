@@ -74,10 +74,13 @@ Para poder realizar el proyecto fue necesario seguir una serie de pasos para la 
 5. El comando "vagrant ssh" nos permite administrar la VM, permitiendonos acceder a otro dispositivo a través de la red y ejecutar comandos en la maquina remota, esto lo podemos observar en la siguiente imagén:
 
 ![Imagen de WhatsApp 2023-05-18 a las 10 15 58](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/0f101a80-2de7-4183-af29-2c1937176e45)
+Imagen 2: Uso de comando "vagrant ssh".
 Esto nos ayuda a acceder al shell de la VM y trabajar en ella directamente.
 
 ### **_TOPOLOGIA DE RED PROYECTO 1_**
 ![image](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/e5a588dc-0a82-4926-9099-c79d0a81deb6)
+Imagen 3: Topologia de red primera parte del proyecto.
+
 
 En esta topología es posible encontrar una red en la cual hay una conexión directa de  Switch con 4 host.
 
@@ -96,20 +99,31 @@ Todos estos comandos fueron necesarios para poder crear y realizar la parte 1 de
 
 Todo esto lo podemos observar en la siguiente imagen:
 ![Imagen de WhatsApp 2023-05-18 a las 10 26 12](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/7a1a7f58-5426-4e48-99ca-6c04556307af)
+Imagen 4: Configuracion topologia de red primera parte del proyecto.
+
+
 
 Por Ultimo para verificar que el funcionamiento esta correcto utilizamos el comando "" esto con el fin dee corroborar su funcionamiento; tal y como se puede ver en la siguiente imagen:
 
 (ANEXAR IMAGEN)
+Imagen 5: Uso comando sudo confirmar el funcionamiento.
 
 ## **_Segunda Parte del proyecto 1: SDN Controllers using POX_**
 ### **_TOPOLOGIA DE RED PROYECTO 1 PARTE 2_**
 
 ![image](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/f3dfc46f-c33a-4faa-a5b6-45a634d2061c)
 
+Imagen 6: Topologia de red segunda parte del Proyecto 1.
+
 En este punto reutilizamos la topología de la parte 1, pero tocaba incluir un controlador por el cual podiamos configurar un Firewall para poder administrar el flujo de paquetes dentro de nuestra topología; esto teniendo en cuenta que h1 y h4 están en la misma subred y en una diferente de h2 y h3. La administración del flujo se puede detallar en la siguiente imagen: 
 
 ![image](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/9a8ce820-5f9d-4dc4-9f32-e60e6edd3050)
+Imagen 7:Tabla funcionamiento Firewall.
 
+Por ultimo podemos ver la configuración realizada e implemantada en este proyecto el la siguiente imagen:
+
+(ANEXAR IMAGEN)
+Imagen 8: Configuraciones implemnetadas en el Firewall.
 
 
 
