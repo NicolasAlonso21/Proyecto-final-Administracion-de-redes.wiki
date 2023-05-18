@@ -59,6 +59,20 @@ Esto nos ayuda a acceder al shell de la VM y trabajar en ella directamente.
 En esta topología es posible encontrar una red en la cual hay una conexión directa de  Switch con 4 host.
 
 ### **_Creación de la topologia en mininet_**
+* Topo = Es una clase para la topología en Mininet. 
+* Mininet = Clase principal para administrar y configurar la red.
+* DumpNodeConnections = Envia las conexiones hacia un conjunto de nodos terminales.
+* def build (self) = Crear la topología en Mininet.
+* self.addSwitch() = Agregar Switch.
+* Self.addHost() = Agregar Host.
+* Self.addlink(h#,s#) = En este se agrega un enlace bidireccional en Topo entre los Host y los Switch.
+* net.start() = Inicia la topología de red.
+* net.stop() = Detiene la topología de red.
+
+Todo esto lo podemos observar en la siguiente imagen:
+![Imagen de WhatsApp 2023-05-18 a las 10 26 12](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/7a1a7f58-5426-4e48-99ca-6c04556307af)
+
+
 
 # **_RESULTADOS Y VERIFICACIÓN_**
 
