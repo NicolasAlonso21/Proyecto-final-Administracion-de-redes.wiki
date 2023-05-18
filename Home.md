@@ -32,6 +32,8 @@ Esto nos ayuda a acceder al shell de la VM y trabajar en ella directamente.
 
 En esta topología es posible encontrar una red en la cual hay una conexión directa de  Switch con 4 host.
 
+### **_Creación de la topologia en mininet_**
+
 # **_RESULTADOS Y VERIFICACIÓN_**
 
 # **_CONCLUSIONES_**
