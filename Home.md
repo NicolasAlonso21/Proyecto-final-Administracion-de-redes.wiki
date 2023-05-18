@@ -19,14 +19,19 @@ Las redes definidas por software, son importantes permiten un mejor dominio, de 
 3.	¿Cómo funcionan las redes definidas por software?
 Las redes definidas por software (SDN) funcionan separando el plano de control (control plane) del plano de datos (data plane) en los dispositivos de red. En lugar de utilizar la lógica de control distribuida en cada dispositivo, SDN utiliza un controlador centralizado para administrar la lógica de control de toda la red.
 El funcionamiento de SDN se puede describir de la siguiente manera:
+
 **3.1 Controlador de software:**
 El controlador de software actúa como el cerebro de la red. Es el componente centralizado que toma decisiones y controla el comportamiento de los dispositivos de red. Los controladores de software pueden ejecutarse en servidores dedicados o máquinas virtuales.
+
 **3.2 Plano de control:**
 El proceso de toma de decisiones ocurre en el plano de control de SDN. El controlador de software decide sobre el enrutamiento de paquetes, las políticas de seguridad y la gestión de los recursos de la red mediante algoritmos y políticas.
+
 **3.3 Plano de datos:**
 Los equipos de red, como conmutadores y enrutadores, constituyen el plano de datos en SDN. De acuerdo con las pautas dadas por el controlador del software, estos dispositivos son los encargados de transmitir los paquetes de datos. En SDN, los dispositivos de red se simplifican y, en su configuración más básica, se denominan "conmutadores" o "conmutadores".
+
 **3.4 Comunicación entre el controlador y los dispositivos de red:**
 A través de un protocolo como OpenFlow, el controlador de software puede comunicarse con los dispositivos de red. Con la ayuda de este protocolo, el controlador puede informarse hacia dispositivos de red para enviar y recibir comandos y actualizaciones de estado.
+
 **3.5 Interfaces de programación de aplicaciones (API):**
 SDN generalmente viene con una colección de API estándar de la industria que permiten el desarrollo de aplicaciones únicas que se comunican mediante programación con la red. Con la ayuda de estas API, los programadores pueden automatizar el control y la gestión de la red y, al mismo tiempo, personalizarla para cumplir requisitos particulares.
 
