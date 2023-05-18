@@ -35,6 +35,25 @@ A través de un protocolo como OpenFlow, el controlador de software puede comuni
 **3.5 Interfaces de programación de aplicaciones (API):**
 SDN generalmente viene con una colección de API estándar de la industria que permiten el desarrollo de aplicaciones únicas que se comunican mediante programación con la red. Con la ayuda de estas API, los programadores pueden automatizar el control y la gestión de la red y, al mismo tiempo, personalizarla para cumplir requisitos particulares.
 
+4.	¿Qué tipo de redes definidas por software existen?
+Los diversos tipos de redes definidas por software (SDN) se pueden categorizar según el tipo de controladores utilizados o el punto de intervención de la capa de red, a continuación, se nombrarán algunos de los tipos de SDN más comunes, pero cabe mencionar que estos tipos no incluyen todo y que cada implementación puede ser distinta y personalizada para cumplir con los requisitos particulares de una empresa u organización.
+**4.1 SDN centralizada:**
+En este método, un controlador central solitario tiene control sobre toda la red. Tomar decisiones y dar órdenes a los dispositivos en red son responsabilidades del controlador.
+
+**4.2 SDN basada en enrutadores:**
+En este tipo de SDN, los enrutadores tradicionales son los principales dispositivos controlados por el controlador de software. El controlador toma decisiones de enrutamiento y configura los enrutadores para transmitir los paquetes según las políticas y reglas establecidas.
+
+**4.3 SDN para centros de datos:**
+Este tipo de SDN está orientado a la gestión y el control de redes en entornos de centros de datos. mejora la gestión de recursos y la automatización de redes en los centros de datos.
+
+**4.4 SDN híbrida:**
+Para satisfacer necesidades particulares, la SDN híbrida combina varias estrategias y componentes de SDN. Junto con enrutadores y conmutadores, también puede incluir una combinación de controladores centralizados y distribuidos.
+
+**4.5 SDN distribuida:**
+En contraste con la SDN centralizada, la SDN distribuida utiliza múltiples controladores distribuidos en la red. Cada controlador puede tomar decisiones localmente y tener control sobre un área particular de la red. Los controladores pueden comunicarse entre sí para intercambiar información y planificar acciones.
+
+5.	¿Cuáles son las ventajas y limitaciones comparado al paradigma tradicional de redes?
+SDN (Software Defined Networking) ofrece muchas ventajas sobre las redes tradicionales, como una mayor adaptabilidad, automatización, programabilidad, optimización de recursos y libertad creativa. Sin embargo, tienen algunas desventajas, incluida la dependencia de la infraestructura heredada, los problemas de privacidad y seguridad, la complejidad de la implementación y los problemas de escalabilidad en entornos grandes. Al decidir si adoptar SDN, es importante considerar cuidadosamente sus ventajas y desventajas, y qué tan bien se adapta a los objetivos y necesidades de la red y la organización.
 
 
 # **_PROCEDIMIENTO PARTE 2 (PROYECTO FINAL)_**
@@ -79,4 +98,8 @@ Todo esto lo podemos observar en la siguiente imagen:
 
 # **_CONCLUSIONES_**
 
+Dado que la red de transacciones se implementa en Mininet, el comportamiento de la red se puede simular e imitar con precisión y realismo. Esto proporciona un entorno controlado para probar y verificar el comportamiento de la red y detectar posibles problemas. Iperf y pingall se utilizan para medir el rendimiento al verificar la conectividad de una red empresarial. Estos comandos demostraron ser herramientas útiles y validaron la adopción del paradigma SDN para redes empresariales.
+
 # **_REFERENCIAS_**
+
+"Section3-IntroMininet". courses.cs.washington.edu. https://courses.cs.washington.edu/courses/cse461/21sp/slides/Section3-IntroMininet.pdf (accedido el 18 de mayo de 2023).
