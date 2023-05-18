@@ -12,6 +12,9 @@ Juan Pablo Mateus Pardo
 
 # **_PROCEDIMIENTO PARTE 2 (PROYECTO FINAL)_**
 ## **_Primera Parte del proyecto 1: Mininet Primer_**
+## **_TOPOLOGIA DE RED PROYECTO 1_**
+![image](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/e5a588dc-0a82-4926-9099-c79d0a81deb6)
+
 Para poder realizar el proyecto fue necesario seguir una serie de pasos para la correcta ejecución del trabajo asignado. La manera de proceder fue la siguiente:
 1. Hacer la instalacion de Vagrant y VirtualBox; el VirtualBox es aquel que sirve como proveedor de niestra máquina virtual (VM).
 2. Desoues es necesario ejecutar Vagrant SSH en el directorio, esto con el fin de poder establecer la conexión SSH dentro de la maquina virtual (VM).
@@ -20,7 +23,13 @@ Para poder realizar el proyecto fue necesario seguir una serie de pasos para la 
 
 (ANEXAR IMAGEN)
 
+5. El comando "vagrant ssh" nos permite administrar la VM, permitiendonos acceder a otro dispositivo a través de la red y ejecutar comandos en la maquina remota, esto lo podemos observar en la siguiente imagén:
 
+(ANEXAR IMAGEN)
+
+Esto nos ayuda a acceder al shell de la VM y trabajar en ella directamente.
+
+### **_TOPOLOGIA DE RED PROYECTO 1_**
 
 
 
