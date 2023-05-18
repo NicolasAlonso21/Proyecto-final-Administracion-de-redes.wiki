@@ -102,6 +102,13 @@ Por Ultimo para verificar que el funcionamiento esta correcto utilizamos el coma
 (ANEXAR IMAGEN)
 
 ## **_Segunda Parte del proyecto 1: SDN Controllers using POX_**
+### **_TOPOLOGIA DE RED PROYECTO 1 PARTE 2_**
+
+![image](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/f3dfc46f-c33a-4faa-a5b6-45a634d2061c)
+
+En este punto reutilizamos la topología de la parte 1, pero tocaba incluir un controlador por el cual podiamos configurar un Firewall
+
+![image](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/9a8ce820-5f9d-4dc4-9f32-e60e6edd3050)
 
 
 
