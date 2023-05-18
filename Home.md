@@ -13,8 +13,10 @@ Juan Pablo Mateus Pardo
 SDN significa "Software-Defined Networking", que en español se traduce como "Redes Definidas por Software". Es un enfoque arquitectónico de la red que permite controlar de manera inteligente y centralizada las redes utilizando controladores basados en software o interfaces de programación de aplicaciones, en términos más simples se puede ver de la siguiente manera, normalmente en una oficina o casa hay dispositivos de red como lo son, computadoras, teléfonos, enrutadores etc., que tienen su propia “inteligencia” que le ayuda a tomar decisiones acerca de, como enviar y recibir datos.
 Resulta que SDN, tiene un enfoque diferente, en lugar de tener está “inteligencia” en cada uno de los dispositivos de la red, se centraliza en un controlador basado en software. Este controlador actúa como el "cerebro" de la red y tiene una vista global de todos los dispositivos y conexiones en la red.
 
+
 2.	¿Por qué es importante?
 Las redes definidas por software, son importantes permiten un mejor dominio, de forma centralizada utilizando los controladores basados en software, haciendo más flexible y automática la gestión de red, con ayuda de sus interfaces de programación, permiten la creación de utilidades personalizadas facilitando la interacción con la red de forma más programática, gracias a esto SDN permite a las organizaciones adaptarse más rápida y eficiente a las necesidades empresariales, mejorando la eficiencia, versatilidad y seguridad en la gestión de redes.
+
 
 3.	¿Cómo funcionan las redes definidas por software?
 Las redes definidas por software (SDN) funcionan separando el plano de control (control plane) del plano de datos (data plane) en los dispositivos de red. En lugar de utilizar la lógica de control distribuida en cada dispositivo, SDN utiliza un controlador centralizado para administrar la lógica de control de toda la red.
@@ -35,6 +37,7 @@ A través de un protocolo como OpenFlow, el controlador de software puede comuni
 **3.5 Interfaces de programación de aplicaciones (API):**
 SDN generalmente viene con una colección de API estándar de la industria que permiten el desarrollo de aplicaciones únicas que se comunican mediante programación con la red. Con la ayuda de estas API, los programadores pueden automatizar el control y la gestión de la red y, al mismo tiempo, personalizarla para cumplir requisitos particulares.
 
+
 4.	¿Qué tipo de redes definidas por software existen?
 Los diversos tipos de redes definidas por software (SDN) se pueden categorizar según el tipo de controladores utilizados o el punto de intervención de la capa de red, a continuación, se nombrarán algunos de los tipos de SDN más comunes, pero cabe mencionar que estos tipos no incluyen todo y que cada implementación puede ser distinta y personalizada para cumplir con los requisitos particulares de una empresa u organización.
 **4.1 SDN centralizada:**
@@ -51,6 +54,7 @@ Para satisfacer necesidades particulares, la SDN híbrida combina varias estrate
 
 **4.5 SDN distribuida:**
 En contraste con la SDN centralizada, la SDN distribuida utiliza múltiples controladores distribuidos en la red. Cada controlador puede tomar decisiones localmente y tener control sobre un área particular de la red. Los controladores pueden comunicarse entre sí para intercambiar información y planificar acciones.
+
 
 5.	¿Cuáles son las ventajas y limitaciones comparado al paradigma tradicional de redes?
 SDN (Software Defined Networking) ofrece muchas ventajas sobre las redes tradicionales, como una mayor adaptabilidad, automatización, programabilidad, optimización de recursos y libertad creativa. Sin embargo, tienen algunas desventajas, incluida la dependencia de la infraestructura heredada, los problemas de privacidad y seguridad, la complejidad de la implementación y los problemas de escalabilidad en entornos grandes. Al decidir si adoptar SDN, es importante considerar cuidadosamente sus ventajas y desventajas, y qué tan bien se adapta a los objetivos y necesidades de la red y la organización.
