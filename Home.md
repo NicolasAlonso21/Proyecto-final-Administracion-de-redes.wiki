@@ -140,8 +140,11 @@ Imagen 8: Configuraciones implemnetadas en el Firewall.
 
 # **_RESULTADOS Y VERIFICACIÓN_**
 
+![Imagen de WhatsApp 2023-05-18 a las 11 38 49](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/9fef919a-3919-48ed-a776-de9f092ea299)
+![Imagen de WhatsApp 2023-05-18 a las 11 39 06](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/9b77cd33-bc5c-469f-a014-727abd75e6f3)
 
-Imagen 9: Imagen validacion el flujo de red en la toplogia.
+
+Imagen 9 y 10: Imagen validacion el flujo de red en la toplogia.
 # **_CONCLUSIONES_**
 
 Dado que la red empresarial implementada en Mininet, el comportamiento de la red se puede simular e imitar con precisión y realismo. Esto proporciona un entorno controlado para probar y verificar el comportamiento de la red y detectar posibles problemas. Iperf y pingall se utilizan para medir el rendimiento al verificar la conectividad de una red empresarial. Estos comandos demostraron ser herramientas útiles y validaron la adopción del paradigma SDN para redes empresariales.
