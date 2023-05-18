@@ -113,6 +113,7 @@ Imagen 4: Configuracion topologia de red primera parte del proyecto.
 Por Ultimo para verificar que el funcionamiento esta correcto utilizamos el comando "" esto con el fin dee corroborar su funcionamiento; tal y como se puede ver en la siguiente imagen:
 
 (ANEXAR IMAGEN)
+
 Imagen 5: Uso comando sudo confirmar el funcionamiento.
 
 ## **_Segunda Parte del proyecto 1: SDN Controllers using POX_**
