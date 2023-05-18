@@ -106,7 +106,7 @@ Por Ultimo para verificar que el funcionamiento esta correcto utilizamos el coma
 
 ![image](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/f3dfc46f-c33a-4faa-a5b6-45a634d2061c)
 
-En este punto reutilizamos la topología de la parte 1, pero tocaba incluir un controlador por el cual podiamos configurar un Firewall
+En este punto reutilizamos la topología de la parte 1, pero tocaba incluir un controlador por el cual podiamos configurar un Firewall para poder administrar el flujo de paquetes dentro de nuestra topología; esto teniendo en cuenta que h1 y h4 están en la misma subred y en una diferente de h2 y h3. La administración del flujo se puede detallar en la siguiente imagen: 
 
 ![image](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/9a8ce820-5f9d-4dc4-9f32-e60e6edd3050)
 
