@@ -122,3 +122,13 @@ Dado que la red de transacciones se implementa en Mininet, el comportamiento de 
 # **_REFERENCIAS_**
 
 "Section3-IntroMininet". courses.cs.washington.edu. https://courses.cs.washington.edu/courses/cse461/21sp/slides/Section3-IntroMininet.pdf (accedido el 18 de mayo de 2023).
+
+"Documentation". GitHub. https://github.com/mininet/mininet/wiki/Documentation (accedido el 18 de mayo de 2023).
+
+"Introduction to Mininet". GitHub. https://github.com/mininet/mininet/wiki/Introduction-to-Mininet#creating (accedido el 18 de mayo de 2023).
+
+"Installing POX — POX Manual Current documentation". Site not found · GitHub Pages. https://noxrepo.github.io/pox-doc/html/#id97 (accedido el 18 de mayo de 2023).
+
+"Create a Learning Switch". GitHub. https://github.com/mininet/openflow-tutorial/wiki/Create-a-Learning-Switch#Controller_Choice_POX_Python (accedido el 18 de mayo de 2023).
+
+"Learning POX OpenFlow controller : Proactive approach". Denys Haryachyy. https://haryachyy.wordpress.com/2014/06/14/learning-pox-openflow-controller-proactive-approach/ (accedido el 18 de mayo de 2023).
