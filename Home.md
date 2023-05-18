@@ -92,9 +92,16 @@ En esta topología es posible encontrar una red en la cual hay una conexión dir
 * net.start() = Inicia la topología de red.
 * net.stop() = Detiene la topología de red.
 
-Todos estos comandos fueron necesarios para poder crear y realizar la parte 1 del proyecto. Los comandos Topo, Mininet, DumpNodeConnection y CLI son aquellos que importan las clases que requeriamos para la elaboración del proyecto; los comandos sel.addSwitch() y self.addHost() son los que nos ayudan a agregar los hosts y los switch para completar la topología definida en el taller y el comando self.
+Todos estos comandos fueron necesarios para poder crear y realizar la parte 1 del proyecto. Los comandos Topo, Mininet, DumpNodeConnection y CLI son aquellos que importan las clases que requeriamos para la elaboración del proyecto; los comandos self.addSwitch() y self.addHost() son los que nos ayudan a agregar los hosts y los switch para completar la topología definida en el taller y el comando self.addlink(h#,s#) es el que nos brinda la conxión entre el host y los switches.
+
 Todo esto lo podemos observar en la siguiente imagen:
 ![Imagen de WhatsApp 2023-05-18 a las 10 26 12](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/7a1a7f58-5426-4e48-99ca-6c04556307af)
+
+Por Ultimo para verificar que el funcionamiento esta correcto utilizamos el comando "" esto con el fin dee corroborar su funcionamiento; tal y como se puede ver en la siguiente imagen:
+
+(ANEXAR IMAGEN)
+
+
 
 
 
