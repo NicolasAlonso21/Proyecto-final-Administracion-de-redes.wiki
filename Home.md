@@ -142,7 +142,7 @@ Imagen 8: Configuraciones implemnetadas en el Firewall.
 
 # **_CONCLUSIONES_**
 
-Dado que la red de transacciones se implementa en Mininet, el comportamiento de la red se puede simular e imitar con precisión y realismo. Esto proporciona un entorno controlado para probar y verificar el comportamiento de la red y detectar posibles problemas. Iperf y pingall se utilizan para medir el rendimiento al verificar la conectividad de una red empresarial. Estos comandos demostraron ser herramientas útiles y validaron la adopción del paradigma SDN para redes empresariales.
+Dado que la red empresarial implementa en Mininet, el comportamiento de la red se puede simular e imitar con precisión y realismo. Esto proporciona un entorno controlado para probar y verificar el comportamiento de la red y detectar posibles problemas. Iperf y pingall se utilizan para medir el rendimiento al verificar la conectividad de una red empresarial. Estos comandos demostraron ser herramientas útiles y validaron la adopción del paradigma SDN para redes empresariales.
 
 # **_REFERENCIAS_**
 
