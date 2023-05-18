@@ -12,8 +12,6 @@ Juan Pablo Mateus Pardo
 
 # **_PROCEDIMIENTO PARTE 2 (PROYECTO FINAL)_**
 ## **_Primera Parte del proyecto 1: Mininet Primer_**
-## **_TOPOLOGIA DE RED PROYECTO 1_**
-![image](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/e5a588dc-0a82-4926-9099-c79d0a81deb6)
 
 Para poder realizar el proyecto fue necesario seguir una serie de pasos para la correcta ejecución del trabajo asignado. La manera de proceder fue la siguiente:
 1. Hacer la instalacion de Vagrant y VirtualBox; el VirtualBox es aquel que sirve como proveedor de niestra máquina virtual (VM).
@@ -21,17 +19,16 @@ Para poder realizar el proyecto fue necesario seguir una serie de pasos para la 
 3. Como paso a seguir es necesario comprobar que la instalación del Mininet haya sido correcta, esto se valida ejecutando "sudo mn --test pingall" en nuestra máquina virtual.
 4. El comando "vagrant up" fue el paso a seguir para inicializar la máquina virtual (VM), tal y como se puede observar a continuación:
 
-(ANEXAR IMAGEN)
+![Imagen de WhatsApp 2023-05-18 a las 10 15 58](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/805ffac1-b215-44d7-97e1-26952d756333)
 
 5. El comando "vagrant ssh" nos permite administrar la VM, permitiendonos acceder a otro dispositivo a través de la red y ejecutar comandos en la maquina remota, esto lo podemos observar en la siguiente imagén:
 
-(ANEXAR IMAGEN)
-
+![Imagen de WhatsApp 2023-05-18 a las 10 15 58](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/0f101a80-2de7-4183-af29-2c1937176e45)
 Esto nos ayuda a acceder al shell de la VM y trabajar en ella directamente.
 
 ### **_TOPOLOGIA DE RED PROYECTO 1_**
-
-
+![image](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/e5a588dc-0a82-4926-9099-c79d0a81deb6)
+E
 
 # **_RESULTADOS Y VERIFICACIÓN_**
 
