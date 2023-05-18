@@ -29,6 +29,7 @@ Esto nos ayuda a acceder al shell de la VM y trabajar en ella directamente.
 
 ### **_TOPOLOGIA DE RED PROYECTO 1_**
 ![image](https://github.com/NicolasAlonso21/Proyecto-final-Administracion-de-redes/assets/78219039/e5a588dc-0a82-4926-9099-c79d0a81deb6)
+
 En esta topología es posible encontrar una red en la cual hay una conexión directa de  Switch con 4 host.
 
 # **_RESULTADOS Y VERIFICACIÓN_**
